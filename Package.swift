@@ -43,7 +43,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/forcedotcom/SalesforceMobileInterfaces-iOS", from: "1.0.0"),
-        .package(url: "https://github.com/Salesforce-Async-Messaging/SMIClientCore-iOS.swift.git", .upToNextMinor(from: "1.13.0")),
+        .package(url: "https://github.com/Salesforce-Async-Messaging/SMIClientCore-iOS.swift.git", .upToNextMinor(from: "1.13.4")),
         .package(url: "https://github.com/salesforce/SharedUI-iOS", .upToNextMajor(from: "1.5.11")),
         // SMIClientCore weak-links this implementation. Declaring the product
         // here turns ModalityConnection events into concrete voice sessions.
@@ -54,28 +54,28 @@ let package = Package(
         // MobileCustomizationFramework is net-new for AgentforceCustomization.
         // Pinned exact to the version the Customization XCFramework was built
         // against (its binary .swiftinterface verifies against that MCF API).
-        .package(url: "https://github.com/salesforce/MobileCustomizationFramework-iOS.git", exact: "6.5.41"),
+        .package(url: "https://github.com/salesforce/MobileCustomizationFramework-iOS.git", exact: "6.5.56"),
     ],
     targets: [
         .binaryTarget(
             name: "AgentforceSDK",
-            url: "https://github.com/salesforce/AgentforceMobileSDK-iOS/releases/download/264.1.0/AgentforceMobileSDK-264-1-0-spm.xcframework.zip",
-            checksum: "ae3be3dc355189ca4cac9676684e4de14e73f0fea39928bea71d649519cb15e7"
+            url: "https://github.com/salesforce/AgentforceMobileSDK-iOS/releases/download/264.2.0/AgentforceMobileSDK-264-2-0-spm.xcframework.zip",
+            checksum: "e1c18003bbe6af62a18da4b38e1708674f372d57fc28c3b514d58cbefeb47da7"
         ),
         .binaryTarget(
             name: "AgentforceVoice",
-            url: "https://github.com/salesforce/AgentforceMobileSDK-iOS/releases/download/264.1.0/AgentforceMobileVoice-264-1-0-spm.xcframework.zip",
-            checksum: "36c9379d69cb78202938ad3168c3e5a32f589f81354e739a9366933d9a559470"
+            url: "https://github.com/salesforce/AgentforceMobileSDK-iOS/releases/download/264.2.0/AgentforceMobileVoice-264-2-0-spm.xcframework.zip",
+            checksum: "b154b4ace4ced31b4ff852dc3ab21cf380b3ea8b48bc5caaa66d77744fcb88b0"
         ),
         .binaryTarget(
             name: "AgentforceService",
-            url: "https://github.com/forcedotcom/AgentforceMobileService-iOS/releases/download/264.1.0/AgentforceMobileService-264-1-0-spm.xcframework.zip",
-            checksum: "8acbfeda76261b77fee0393c5ac5a2dd97494c63dbdc81a6cf5fa8447e12af7b"
+            url: "https://github.com/forcedotcom/AgentforceMobileService-iOS/releases/download/264.2.0/AgentforceMobileService-264-2-0-spm.xcframework.zip",
+            checksum: "77440886f73ae7a81077ac48577c98a11635a45876de77502c44be6669efab2a"
         ),
         .binaryTarget(
             name: "AgentforceCustomization",
-            url: "https://github.com/salesforce/AgentforceMobileSDK-iOS/releases/download/264.1.0/AgentforceMobileCustomization-264-1-0-spm.xcframework.zip",
-            checksum: "1d2be91eab7fc91424338baec341b991e434238a5795769d8564c54b23a937a6"
+            url: "https://github.com/salesforce/AgentforceMobileSDK-iOS/releases/download/264.2.0/AgentforceMobileCustomization-264-2-0-spm.xcframework.zip",
+            checksum: "0f6dfa8ee5c1af596cf683eb348c5b25e4bc9ef1a0fe985b104f8766d31ffbf7"
         ),
         .target(
             name: "AgentforceSDKTarget",
