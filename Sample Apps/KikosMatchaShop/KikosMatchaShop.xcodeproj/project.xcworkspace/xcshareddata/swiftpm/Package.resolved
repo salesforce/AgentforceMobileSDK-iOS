@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/salesforce/AgentforceMobileSDK-iOS.git",
       "state" : {
-        "revision" : "5263103998b9998fbaa44bb6ffd1ee5bc5f7bb20",
-        "version" : "264.0.0"
+        "revision" : "b773ef3a1ed08168c28a8841d9b4c03781f0355e",
+        "version" : "264.2.0"
       }
     },
     {
@@ -24,8 +24,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/salesforce/MobileCustomizationFramework-iOS.git",
       "state" : {
-        "revision" : "8a6f819eabf374f17e430a453d15d506d45fba2b",
-        "version" : "6.5.33"
+        "revision" : "16b7af764ce87dfba9085eaa67fa32275aab0ced",
+        "version" : "6.5.56"
       }
     },
     {
@@ -42,8 +42,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/salesforce/SharedUI-iOS",
       "state" : {
-        "revision" : "7c9589ebfc410a549e30eac6f95f205268af8bce",
-        "version" : "1.6.10"
+        "revision" : "f864cccf094e728e2d2e9c18c3b1765bbd36f3b4",
+        "version" : "1.7.8"
       }
     },
     {
@@ -60,8 +60,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Salesforce-Async-Messaging/SMIClientCore-iOS.swift.git",
       "state" : {
-        "revision" : "12ed4d8ffc5f0213bc80fde585ed03ee664e45f1",
-        "version" : "1.13.0"
+        "revision" : "84e6d63c3eb145455a434f20227da2350d244a98",
+        "version" : "1.13.4"
       }
     },
     {

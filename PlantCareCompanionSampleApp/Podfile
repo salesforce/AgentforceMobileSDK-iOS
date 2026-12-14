@@ -7,7 +7,11 @@ target 'PlantCareCompanionSampleApp' do
   source 'https://cdn.cocoapods.org/'
   use_frameworks!
 
-  pod 'AgentforceSDK', '264.0.0'
+  pod 'AgentforceSDK', '264.2.0'
+
+  target 'PlantCareCompanionSampleAppTests' do
+    inherit! :search_paths
+  end
 end
 
 post_install do |installer|
