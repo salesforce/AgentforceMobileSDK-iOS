@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		0FA8F24155D2E95E733D430F /* Pods_PlantCareCompanionSampleApp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6ACAC6B047F9AE5BFBAF53F6 /* Pods_PlantCareCompanionSampleApp.framework */; };
+		5C3CAEAA6D26F498E35B4C35 /* Pods_PlantCareCompanionSampleAppTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B8AD45107EE8A5FBE5AE8138 /* Pods_PlantCareCompanionSampleAppTests.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -29,11 +30,14 @@
 
 /* Begin PBXFileReference section */
 		222C38F16B3A9D4D64C47EA2 /* Pods-PlantCareCompanionSampleApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PlantCareCompanionSampleApp.debug.xcconfig"; path = "Target Support Files/Pods-PlantCareCompanionSampleApp/Pods-PlantCareCompanionSampleApp.debug.xcconfig"; sourceTree = "<group>"; };
+		4CFFFF463C1B5EE8A15633B0 /* Pods-PlantCareCompanionSampleAppTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PlantCareCompanionSampleAppTests.debug.xcconfig"; path = "Target Support Files/Pods-PlantCareCompanionSampleAppTests/Pods-PlantCareCompanionSampleAppTests.debug.xcconfig"; sourceTree = "<group>"; };
+		528B80EA52D9AC0B5DD1E27D /* Pods-PlantCareCompanionSampleAppTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PlantCareCompanionSampleAppTests.release.xcconfig"; path = "Target Support Files/Pods-PlantCareCompanionSampleAppTests/Pods-PlantCareCompanionSampleAppTests.release.xcconfig"; sourceTree = "<group>"; };
 		6ACAC6B047F9AE5BFBAF53F6 /* Pods_PlantCareCompanionSampleApp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_PlantCareCompanionSampleApp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		8930B9362EB9640C0091E4CD /* PlantCareCompanionSampleApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PlantCareCompanionSampleApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		8930B9432EB9640D0091E4CD /* PlantCareCompanionSampleAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PlantCareCompanionSampleAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		8930B94D2EB9640D0091E4CD /* PlantCareCompanionSampleAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PlantCareCompanionSampleAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		9F9CADF11768B916D699FCA5 /* Pods-PlantCareCompanionSampleApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PlantCareCompanionSampleApp.release.xcconfig"; path = "Target Support Files/Pods-PlantCareCompanionSampleApp/Pods-PlantCareCompanionSampleApp.release.xcconfig"; sourceTree = "<group>"; };
+		B8AD45107EE8A5FBE5AE8138 /* Pods_PlantCareCompanionSampleAppTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_PlantCareCompanionSampleAppTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -73,6 +77,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5C3CAEAA6D26F498E35B4C35 /* Pods_PlantCareCompanionSampleAppTests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -113,6 +118,8 @@
 			children = (
 				222C38F16B3A9D4D64C47EA2 /* Pods-PlantCareCompanionSampleApp.debug.xcconfig */,
 				9F9CADF11768B916D699FCA5 /* Pods-PlantCareCompanionSampleApp.release.xcconfig */,
+				4CFFFF463C1B5EE8A15633B0 /* Pods-PlantCareCompanionSampleAppTests.debug.xcconfig */,
+				528B80EA52D9AC0B5DD1E27D /* Pods-PlantCareCompanionSampleAppTests.release.xcconfig */,
 			);
 			path = Pods;
 			sourceTree = "<group>";
@@ -121,6 +128,7 @@
 			isa = PBXGroup;
 			children = (
 				6ACAC6B047F9AE5BFBAF53F6 /* Pods_PlantCareCompanionSampleApp.framework */,
+				B8AD45107EE8A5FBE5AE8138 /* Pods_PlantCareCompanionSampleAppTests.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -154,6 +162,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 8930B95A2EB9640D0091E4CD /* Build configuration list for PBXNativeTarget "PlantCareCompanionSampleAppTests" */;
 			buildPhases = (
+				12C10113E0E2820DD84649D3 /* [CP] Check Pods Manifest.lock */,
 				8930B93F2EB9640D0091E4CD /* Sources */,
 				8930B9402EB9640D0091E4CD /* Frameworks */,
 				8930B9412EB9640D0091E4CD /* Resources */,
@@ -261,6 +270,28 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
+		12C10113E0E2820DD84649D3 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-PlantCareCompanionSampleAppTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
 		1AEAB32882E9ACA598FB5587 /* [CP] Embed Pods Frameworks */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
@@ -525,6 +556,7 @@
 		};
 		8930B95B2EB9640D0091E4CD /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4CFFFF463C1B5EE8A15633B0 /* Pods-PlantCareCompanionSampleAppTests.debug.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -546,6 +578,7 @@
 		};
 		8930B95C2EB9640D0091E4CD /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 528B80EA52D9AC0B5DD1E27D /* Pods-PlantCareCompanionSampleAppTests.release.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;

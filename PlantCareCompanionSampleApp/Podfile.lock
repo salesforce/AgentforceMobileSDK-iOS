@@ -1,30 +1,30 @@
 PODS:
-  - AgentforceSDK (264.0.0):
-    - AgentforceService (= 264.0.0)
+  - AgentforceSDK (264.2.0):
+    - AgentforceService (= 264.2.0)
     - SalesforceLogging
     - SalesforceNavigation
     - SalesforceNetwork
     - SalesforceUser
     - SharedUI (>= 1.5.11, ~> 1.5)
     - swift-markdown-ui
-  - AgentforceService (264.0.0):
-    - Messaging-InApp-Core (~> 1.13.0)
-    - Messaging-Multimedia-Common (~> 1.13.0)
+  - AgentforceService (264.2.0):
+    - Messaging-InApp-Core (~> 1.13.1)
+    - Messaging-Multimedia-Common (~> 1.13.1)
     - SalesforceLogging (~> 1.0)
     - SalesforceNavigation (~> 1.0)
     - SalesforceNetwork (~> 1.0)
     - SalesforceUser (~> 1.0)
   - cmark_gfm (0.26.0)
-  - Messaging-InApp-Core (1.13.0):
-    - Messaging-Multimedia-Common (= 1.13.0)
+  - Messaging-InApp-Core (1.13.3):
+    - Messaging-Multimedia-Common (= 1.13.3)
     - SQLCipher (>= 4.10.0)
-  - Messaging-Multimedia-Common (1.13.0)
+  - Messaging-Multimedia-Common (1.13.3)
   - NetworkImage (6.0.1)
   - SalesforceLogging (1.1.0)
   - SalesforceNavigation (1.1.0)
   - SalesforceNetwork (1.1.0)
   - SalesforceUser (1.1.0)
-  - SharedUI (1.6.10):
+  - SharedUI (1.7.8):
     - SLDSIcons (~> 1.2)
   - SLDSIcons (1.2.7)
   - SQLCipher (4.17.0):
@@ -37,7 +37,7 @@ PODS:
     - NetworkImage
 
 DEPENDENCIES:
-  - AgentforceSDK (= 264.0.0)
+  - AgentforceSDK (= 264.2.0)
 
 SPEC REPOS:
   https://github.com/forcedotcom/SalesforceMobileSDK-iOS-Specs.git:
@@ -58,21 +58,21 @@ SPEC REPOS:
     - Messaging-Multimedia-Common
 
 SPEC CHECKSUMS:
-  AgentforceSDK: 04079bb88122e476bc19afbbca279d8fea5f302b
-  AgentforceService: cd18501f564d72d31d9b8c8bae67ad14fc01b7de
+  AgentforceSDK: 469a09cbabb4a3691082f4d58b74e65c38c291ad
+  AgentforceService: e7df99655e444239bca608f2593f27076eed1178
   cmark_gfm: 9d458ed3cc6c095911a752c6dc2a69951e0a6532
-  Messaging-InApp-Core: bba130ea642cb3a6d8b45868da15577f8e38c7b7
-  Messaging-Multimedia-Common: 92daa84007bf308dce19f089f33badaa238482b2
+  Messaging-InApp-Core: c7a299ae2848afc31a1058d5b236f4d318b5407b
+  Messaging-Multimedia-Common: d30d9afd9d77bc2c2b0b3ad57dbe634f27e47eac
   NetworkImage: 294cd73dda97309cf9da83626f1b2ec7b2801cca
   SalesforceLogging: 50bfdefe2f55229630407776dc9c8ce0c3b3e277
   SalesforceNavigation: a1557423f361855f21ada78383c5de4e60bcd01d
   SalesforceNetwork: dca34a55ac8fe9570048be708348efca38920a0d
   SalesforceUser: a41ceff76ce2909d1aa88f445e2136cd7b23b6c5
-  SharedUI: ed30bc970fd12f99be7cc26a408108c8bb635955
+  SharedUI: d8959721489713c2db088364857bd12c8bc18576
   SLDSIcons: 7b647dc75e1254b347a5d8a0f57dbcb607c2299a
   SQLCipher: 3e998171224d7a5098ad058a5c242eb3bbcbda00
   swift-markdown-ui: b957d239fcc61a383c29bf935effb6cbfb35dda0
 
-PODFILE CHECKSUM: f08f1734eb2b37eba60b040a83f8c45134b79616
+PODFILE CHECKSUM: fbad8eb2578c5ad46264bdee60037504e19c1838
 
 COCOAPODS: 1.16.2
