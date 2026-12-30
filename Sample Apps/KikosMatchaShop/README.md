@@ -118,8 +118,8 @@ dependency — `AgentforceSDK`, `AgentforceVoice`, and their transitive packages
 SharedUI, …). Watch the status bar at the top of Xcode for *"Resolving Package Graph"* →
 *"Fetching…"*. **The first open can take a few minutes** while it pulls down the binary
 XCFrameworks — let it finish before you build. (The project already references the
-`AgentforceMobileSDK-iOS` package as a remote dependency pinned to an exact version, currently
-`264.0.0`, so there is no manual *Add Package* step.)
+`AgentforceMobileSDK-iOS` package as a remote dependency pinned to an exact version, so there
+is no manual *Add Package* step.)
 
 **Step 3 — Pick a simulator and run.** In the destination menu at the top of Xcode, choose an
 **iOS 18.6+** simulator (e.g. *iPhone 16*), then press **⌘R** (or click ▶︎).
