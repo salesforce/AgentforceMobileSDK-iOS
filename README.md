@@ -313,7 +313,8 @@ let serviceConfig = ServiceAgentConfiguration(
     serviceUISettings: ServiceUISettings(
         downloadTranscript: true,
         endConversation: true
-    )
+    ),
+    forceConfigEndPoint: "https://your-domain.my.salesforce.com" // Your org's My Domain URL
 )
 ```
 
