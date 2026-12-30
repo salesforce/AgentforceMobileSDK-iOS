@@ -597,7 +597,7 @@
 			repositoryURL = "https://github.com/salesforce/AgentforceMobileSDK-iOS.git";
 			requirement = {
 				kind = exactVersion;
-				version = 264.0.0;
+				version = 264.2.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
