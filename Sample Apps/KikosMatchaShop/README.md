@@ -91,8 +91,8 @@ KikosMatchaShopUITests/                         # UI tests
 
 ### Prerequisites
 
-- macOS with **Xcode 26+** (the iOS 18.6 SDK, `git`, and the iOS simulators all ship with Xcode)
-- iOS 18.6+ deployment target
+- macOS with Xcode, including `git` and the iOS simulators
+- iOS 18.6+ deployment target (this is the sample's setting; the SDK itself supports iOS 17)
 - Swift 5.0+
 - A Salesforce org with Agentforce configured — needed to actually talk to an agent. The app
   still builds and runs without one; you just can't start a conversation until it's set (see
@@ -117,8 +117,9 @@ open KikosMatchaShop.xcodeproj
 dependency — `AgentforceSDK`, `AgentforceVoice`, and their transitive packages (LiveKit,
 SharedUI, …). Watch the status bar at the top of Xcode for *"Resolving Package Graph"* →
 *"Fetching…"*. **The first open can take a few minutes** while it pulls down the binary
-XCFrameworks — let it finish before you build. (The package is referenced locally at the repo
-root via `XCLocalSwiftPackageReference`, so there is no manual *Add Package* step.)
+XCFrameworks — let it finish before you build. (The project already references the
+`AgentforceMobileSDK-iOS` package as a remote dependency pinned to an exact version, currently
+`264.0.0`, so there is no manual *Add Package* step.)
 
 **Step 3 — Pick a simulator and run.** In the destination menu at the top of Xcode, choose an
 **iOS 18.6+** simulator (e.g. *iPhone 16*), then press **⌘R** (or click ▶︎).
